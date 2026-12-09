@@ -1,0 +1,3 @@
+n = 172;
+m = 5;
+denominations = array1d(1..5, [1, 3, 7, 8, 9]);

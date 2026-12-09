@@ -1,0 +1,11 @@
+# source file name: csplib ref model example instance
+
+n = 5
+
+adj = [
+    [0, 1, 0, 1, 0],
+    [1, 0, 1, 0, 0],
+    [0, 1, 0, 1, 1],
+    [1, 0, 1, 0, 1],
+    [0, 0, 1, 1, 0],
+]

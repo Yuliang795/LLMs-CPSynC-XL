@@ -1,0 +1,14 @@
+# source file name: csplib ref model example instance
+
+n = 4
+r = 1   # red
+ry = 2  # red-yellow
+g = 3   # green
+y = 4   # yellow
+
+allowed = [
+    [1, 1, 3, 3],
+    [2, 1, 4, 1],
+    [3, 3, 1, 1],
+    [4, 1, 2, 1],
+]

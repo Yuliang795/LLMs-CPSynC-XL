@@ -1,0 +1,19 @@
+# difficulty=difficult; family=caterpillar; settings=(spine_len=8, leaf_counts=[1, 2, 0, 1, 1, 0, 2, 0]); n=15; m=14; density=0.133; feasible_by=exact_search
+m = 14
+n = 15
+graph = [
+    [1, 2],
+    [2, 3],
+    [3, 4],
+    [4, 5],
+    [5, 6],
+    [6, 7],
+    [7, 8],
+    [1, 9],
+    [2, 10],
+    [2, 11],
+    [4, 12],
+    [5, 13],
+    [7, 14],
+    [7, 15],
+]

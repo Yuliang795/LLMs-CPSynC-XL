@@ -1,0 +1,3 @@
+n_groups = 6
+n_per_group = 6
+n_rounds = 3

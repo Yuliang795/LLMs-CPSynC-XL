@@ -1,0 +1,3 @@
+n_groups = 7
+n_per_group = 7
+n_rounds = 7

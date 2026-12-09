@@ -1,0 +1,8 @@
+__pycache__/
+*.xml
+*.log
+solver_*.log
+.env
+.venv/
+venv/
+.DS_Store

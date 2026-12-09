@@ -1,0 +1,4 @@
+capacity = 25;
+nItems = 4;
+item_weights = array1d(1..4, [4, 5, 7, 10]);
+item_values = array1d(1..4, [572, 653, 946, 1355]);

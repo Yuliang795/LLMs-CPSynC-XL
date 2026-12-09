@@ -1,0 +1,14 @@
+numcars = 10;
+numoptions = 5;
+numclasses = 6;
+numberPerClass = array1d(1..6, [1, 1, 2, 2, 2, 2]);
+optionsRequired = array2d(1..6, 1..5, [
+    1, 0, 1, 1, 0,
+    0, 0, 0, 1, 0,
+    0, 1, 0, 0, 1,
+    0, 1, 0, 1, 0,
+    1, 0, 1, 0, 0,
+    1, 1, 0, 0, 0
+]);
+windowSize = array1d(1..5, [2, 3, 3, 5, 5]);
+optMax = array1d(1..5, [1, 2, 1, 2, 1]);

@@ -1,0 +1,5 @@
+N = 5;
+L = 34;
+nItems = 3;
+i_length = array1d(1..3, [6, 8, 20]);
+i_demand = array1d(1..3, [7, 8, 2]);

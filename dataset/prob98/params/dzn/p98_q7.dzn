@@ -1,0 +1,14 @@
+nRacks = 4;
+nCardTypes = 5;
+nModels = 2;
+models = array2d(1..2, 1..3, [
+    144, 6, 152,
+    195, 7, 252
+]);
+cardTypes = array2d(1..5, 1..2, [
+    4, 5,
+    18, 3,
+    19, 2,
+    22, 1,
+    25, 1
+]);

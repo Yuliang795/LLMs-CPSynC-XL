@@ -1,0 +1,13 @@
+nRacks = 3
+nCardTypes = 4
+nModels = 2
+models = [
+  [94, 4, 99],
+  [232, 7, 286]
+]
+cardTypes = [
+  [18, 4],
+  [20, 2],
+  [25, 2],
+  [35, 1]
+]

@@ -1,0 +1,13 @@
+# original file: csplib ref model example instance
+r = 4
+n = 5
+
+demand = [
+    [0, 1, 0, 1, 0],
+    [1, 0, 1, 0, 0],
+    [0, 1, 0, 0, 1],
+    [1, 0, 0, 0, 0],
+    [0, 0, 1, 0, 0],
+]
+
+capacity_nodes = [3, 2, 2, 1]

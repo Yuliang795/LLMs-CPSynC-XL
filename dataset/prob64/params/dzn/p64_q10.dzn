@@ -1,0 +1,4 @@
+container = array1d(1..2, [12, 15]);
+n = 7;
+widths = array1d(1..7, [10, 8, 6, 4, 1, 1, 9]);
+heights = array1d(1..7, [1, 5, 5, 5, 5, 6, 1]);

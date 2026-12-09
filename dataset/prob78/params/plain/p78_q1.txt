@@ -1,0 +1,4 @@
+capacity = 25
+nItems = 4
+item_weights = [4, 5, 7, 10]
+item_values = [572, 653, 946, 1355]
